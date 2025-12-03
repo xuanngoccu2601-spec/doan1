@@ -1,0 +1,21 @@
+/* base.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f5676;
+    color: #fff;
+}
+
+.container {
+    width: 550px;
+    margin: 60px auto;
+}
+
+.login-container {
+    width: 420px;
+    margin: 80px auto;
+}
+
+h1 {
+    font-weight: bold;
+}
